@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-03T05:21:43",
+  "model": "claude-sonnet-5",
+  "summary": "It's December 3rd, which means the MLB calendar is dark — zero games on the board and zero fresh signal across every rating and category. All four ratings show flat 0-0 across the 7d, 14d, and 30d windows, and the category breakdown (trends, runs, sp, bullpen, hitting, bullpen_fatigue) is sitting at n=0 for the same stretch. There's nothing to anchor a \"hot right now\" angle on because the sample is literally empty; whatever the model shows today is pure offseason carryover from the 150-day history, not a live read. Treat today as a research day, not a betting day.\n\nThat said, the season-long numbers still frame what to trust whenever play resumes. R4 remains the standout rating at 64% (119-68, +63.0u) on strong plays, outpacing R1 (56%, +84.0u on volume), R2 (56%, +81.0u), and R3 (58%, +92.0u) — R4's smaller sample (n=187) carries the best win rate per bet, so when games return, prioritize R4 strong-play tags over the others if they conflict. On category combos, trends+sp still leads at 58.0% (370-268, n=638), with trends+runs (57.3%) and trends+bullpen (56.8%) close behind — any rating that pairs trends with sp agreement is the shape to look for first once the slate opens back up. Team-wise, keep LAD (70%, strong 80%, +27.0u) and BOS (70%, strong 76%, +19.0u) flagged as model darlings worth extra weight if they appear on an early spring slate, while NYY remains the one team to fade when strong-played — 39% hit rate and -4.0u on strong plays is a real red flag that's held up over a big enough sample (n=47) to matter. Nothing changes here until games are actually on the board.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 597
+  }
+}
