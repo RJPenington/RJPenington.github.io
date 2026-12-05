@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-05",
+  "generated_at": "2026-12-05T05:21:12",
+  "model": "claude-sonnet-5",
+  "summary": "It's December 5th and the slate is dead — no games today, which means every 14-day, 7-day, and 30-day window across all four ratings reads 0-0 because MLB has been dormant for this window. That's not a model problem, it's a calendar problem: R1 through R4 all show blank recent-form lines across every category (trends, runs, sp, bullpen, hitting, bullpen_fatigue) and zero strong-play action in the last 7/14/30 days. With n=0 across the board, there's nothing live to lean on today — treat any \"hot\" or \"cold\" category flag you see elsewhere as stale until real games resume.\n\nThat said, the season-long shape still tells you where to point the model when action returns. Trends remains the engine across every rating — R1-R3 all sit at 629-489 (56%, n=1118) on trends alone, and it's the backbone of the best category combos: trends+sp leads at 58.0% (370-268, n=638), with trends+runs (57.3%, n=705) and trends+bullpen (56.8%, n=688) right behind. Bullpen_fatigue is the one category to fade across the board — every rating sits at or below 47% season-long (R1-R3 at 520-598, R4 at 203-244), confirming it's been a consistent leak all year, not just recently. On strong plays, R3 is the standout rating (266-196, 58%, +92.0u) and R4 the efficiency leader at 64% (119-68, +63.0u) despite far fewer looks — both worth weighting heavier once volume returns. Team-wise, when the model likes LAD on a strong play it's been automatic: 28-7 (80%, +27.0u), with BOS (76%, +19.0u) and TBR (70%, +21.0u) also money teams to circle. NYY is the one name to treat skeptically even when picked — 49% straight up and -4.0u on strong plays, the only red number in the team log. File all of this away; with the slate empty today, the real test comes when games resume and we see whether trends+sp and the R3/R4 strong-play edge carry into the next live window.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 679
+  }
+}
