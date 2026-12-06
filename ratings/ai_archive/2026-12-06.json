@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-06",
+  "generated_at": "2026-12-06T05:21:37",
+  "model": "claude-sonnet-5",
+  "summary": "First thing to flag: the MLB season is effectively over — zero games in the last 7, 14, and 30 days across every rating and category. There's no live slate to anchor picks against today, so n=0 everywhere in the recent-form windows means RJ is working purely off season-long baselines right now, not hot/cold streaks. Treat any \"hot\" or \"cold\" category talk as moot until games resume; the model simply hasn't had fresh data to chew on since the last date in this window, and nothing in the rating x category table clears the bar for a trend call.\n\nThat puts full weight on the season aggregates for any theoretical plays today, and they still tell a clear story. R4 is the class of the field at 64% (119-68, +63.0u) on strong plays, outperforming R1-R3 which all sit in the 56-58% range with similar unit totals (+84.0u, +81.0u, +92.0u on bigger samples). Trends remains the top category across every rating (56% season-wide, n=1118) and the engine behind the best combo plays — trends+sp leads all category pairings at 58.0% (370-268, n=638), with trends+runs (57.3%) and trends+bullpen (56.8%) close behind. If and when games resume, lean into trends-anchored combos first. On team trust, LAD is the standout when the model likes them strong — 28-7 (80%, +27.0u) — with BOS close behind at 76% on strong plays (+19.0u). Fade NYY entirely when flagged strong: 9-14 (39%, -4.0u) is the one clear red flag in the team data, bucking the trend of every other top-volume team being profitable. Until live games return, this is the exact profile to build bets around: R4 plus trends-driven combos, LAD/BOS when strong, NYY avoided regardless of signal strength.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 589
+  }
+}
