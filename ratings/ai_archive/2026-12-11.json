@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-11T05:20:56",
+  "model": "claude-sonnet-5",
+  "summary": "It's the dead of winter, and the slate reflects it: zero games last 7, 14, and 30 days across every rating and category, meaning there's nothing fresh to chase today — the model is running on pure season-long signal with no recent sample to confirm or contradict it. That's the headline. No hot or cold combos are flagged because n=0 across the board in the \"recent form\" windows, so treat any lean today as a season-baseline bet, not a hot-hand bet. If there's no action on the board today, this is the expected state of the model between slates — don't force signal that isn't there.\n\nLeaning on what actually holds up across 158 dates, R3 remains the class of the field at 58% (266-196, +92.0u) on strong plays, with R4 the efficiency leader at 64% (119-68, +63.0u) albeit on a smaller sample. R1 and R2 trail slightly in strong-play win rate (56% each) but both still print positive units (+84.0u, +81.0u). Category-wise, trends is the engine: trends+sp (58.0%, 370-268) and trends+runs (57.3%, 404-301) are the two best agreement combos on record, so any game today where trends and sp (or runs) line up on the same side is the shape of bet worth the most weight regardless of rating used. Avoid leaning hard on bullpen_fatigue in isolation — it's sub-.500 across every rating (R1 47%, R2 47%, R3 47%, R4 45%) all season.\n\nOn team trust, if MIL, TBR, BOS, or LAD show up on today's board, lean in — all four sit at 69-70% win rate when picked, and BOS/LAD are elite on strong plays specifically (76% and 80% respectively, +19.0u and +27.0u). NYY is the one team to fade when the model likes them: 49% overall and a brutal 39% (9-14, -4.0u) on strong plays — if NYY shows up as a strong play today, treat it as a contrarian red flag rather than a green light. With no recent-form data to lean on, today's edge comes down to combo agreement (trends+sp/runs) and team familiarity (MIL/TBR/BOS/LAD) over any single rating's hot streak.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 721
+  }
+}
