@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-12",
+  "generated_at": "2026-12-12T05:23:03",
+  "model": "claude-sonnet-5",
+  "summary": "No live rating×category action over the past 7 or 14 days — it's the offseason gap in the data, with every window showing n=0 across R1 through R4. That means today's briefing leans entirely on season-long signal, and the hierarchy there is clean: R3 is the sharpest rating on strong plays (266-196, 58%, +92.0u, n=462), edging out R1 (+84.0u) and R2 (+81.0u), while R4 — the smallest sample at n=187 — posts the best rate of the group at 64% and +63.0u. If today's board gives you a strong-play séance between R3 and R4 on the same game, trust R4's hit rate but size with R3's volume-proven edge.\n\nCategory agreement remains the backbone of the model: trends+sp is the top combo at 58.0% (370-268, n=638), with trends+runs (57.3%) and trends+bullpen (56.8%) right behind. Any game where trends lines up with sp and runs simultaneously is as close to a green light as this model issues — look for that triple-stack on tonight's slate before leaning on a single-category read. Bullpen_fatigue remains the one rating/category combo to fade across the board, sitting at 45-47% for every rating (R1 520-598, R2 520-598, R3 520-598, R4 203-244) — if fatigue is driving a play against the other categories, downgrade confidence.\n\nOn team trends, the model's record when liking LAD (39-17, 70%, strong 28-7 at 80%, +27.0u) and BOS (39-17, 70%, strong 22-7 at 76%, +19.0u) makes either a green light if they're in tonight's picks, especially on strong plays. TBR (44-19, 70%, strong +21.0u) and MIL (51-23, 69%, strong +18.0u) carry the same weight — all four franchises reward the model's conviction disproportionately to the field. The one team to treat cautiously is NYY: picked 47 times at just 49%, and strong plays on them are flat-out bad (9-14, 39%, -4.0u). If NYY shows up as a strong play tonight, that's the single biggest fade signal on the board regardless of which rating is generating it.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 718
+  }
+}
