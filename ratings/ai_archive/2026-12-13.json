@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-13",
+  "generated_at": "2026-12-13T05:19:52",
+  "model": "claude-sonnet-5",
+  "summary": "No live action today — it's the offseason, and every 14-day and 7-day window sits flat at 0-0 across all four ratings. That's expected for a December 13 date; MLB doesn't play, so the model has nothing fresh to chew on. With no slate on the board, there's no game-level agreement to parse and no hot/cold category flags lighting up anywhere in the rating x category table. All six categories across R1-R4 show identical zeroes in the recent-form window, confirming this is a true dead period rather than a data gap.\n\nThat makes today a pure season-aggregate review, and the long-sample signal is clear: R4's strong-play bucket is the standout performer at 119-68 (64%, +63.0u, n=187) season-long, outpacing R1 (56%, +84.0u), R2 (56%, +81.0u) and R3 (58%, +92.0u) on a rate basis even though its sample is smaller. When the board reopens, lean on R4 strong plays first if volume allows. On category combos, trends+sp (58.0%, n=638) and trends+runs (57.3%, n=705) remain the top-converting pairs all season — any team the model likes through both of those lenses simultaneously is the shape of play to chase once games resume. Team-wise, keep LAD and BOS flagged for when the slate returns: LAD strong plays sit at 80% (+27.0u) and BOS at 76% (+19.0u), both well clear of the pack, while NYY is the one name to fade — a losing 49% overall and -4.0u on strong plays makes it the lone red flag among high-volume teams. File these away; nothing changes until Opening Day gives the model fresh games to grade.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 547
+  }
+}
