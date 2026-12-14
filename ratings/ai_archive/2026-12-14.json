@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-14",
+  "generated_at": "2026-12-14T05:23:21",
+  "model": "claude-sonnet-5",
+  "summary": "MLB's offseason, and the model knows it — every 14-day window across all four ratings and R1-R4's strong-play ledger reads 0-0 with zero units moved. That's not model decay, that's the calendar: no games last two weeks means no fresh signal, and with 161 dates of history already baked into these season marks, nothing here should be mistaken for a hot or cold streak. Treat everything below as the season-long baseline, not today's edge, because today's slate simply isn't generating new inputs right now.\n\nThat said, the season numbers remain the only trustworthy guide for when games do resume, and they're worth locking in. R3 is the class of the field on strong plays at 58% (266-196, +92.0u) and leads category-blended accuracy too — trends+sp is the single best combo in the shop at 58.0% (370-268, n=638), with trends+runs (57.3%, 404-301) and trends+bullpen (56.8%, 391-297) right behind. Trends is the common thread in every top combo, and it's the only category hitting 56% straight-up across all three primary ratings (629-489, n=1118) — when trends stacks with a second category, lean in hard. Avoid bullpen_fatigue as a decision-maker; it's sub-.500 across the board (R1-R3 all 47%, R4 45%), a year-long drag rather than a day-specific wobble.\n\nOn teams, the model's favorites are earning their volume: LAD strong plays are 28-7 (80%, +27.0u) and BOS strong plays sit at 76% (22-7, +19.0u) — both are auto-plays if either club appears on tonight's board at strong-rating strength. MIL (69%, n=74) and TBR (70%, n=63) are the volume leaders and both stay profitable at the strong-play tier. Fade NYY when the model likes them — strong plays there are underwater at 39% (9-14, -4.0u), the only team on this list losing money outright. Once games resume, prioritize trends-anchored combos on LAD/BOS/TBR/MIL slates and treat any NYY \"lean\" skeptically until the sample refreshes.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 695
+  }
+}
