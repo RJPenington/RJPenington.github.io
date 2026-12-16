@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-16",
+  "generated_at": "2026-12-16T05:21:53",
+  "model": "claude-sonnet-5",
+  "summary": "The headline number today isn't a hot streak — it's silence. Every rating's 14-day window reads 0-0 (n=0) across all six categories, and the strong-play units_net shows the same goose egg for 7d/30d/14d across R1-R4. That's the clearest signal in the data: we're in the dead zone between the World Series and spring, so none of RJ's model confidence should come from \"recent form\" trends right now. Anything that looks like a hot or cold combo this week is noise, not signal — don't chase a small-n blip if one shows up on a stray game, because the infrastructure for building real 14-day edges simply isn't running yet.\n\nWith no live 14-day read, lean entirely on the season-long architecture until volume returns. R3 remains the class of the field at 58% (266-196, +92.0u) on strong plays, with R1 (+84.0u) and R2 (+81.0u) close behind — R4's smaller sample still posts the best rate at 64% (119-68, +63.0u), worth weighting heavier when it fires given it's outperforming the big-volume raters on a per-bet basis. On category stacking, trends+sp is the premium combo at 58.0% (370-268, n=638), with trends+runs (57.3%) and trends+bullpen (56.8%) right behind — any game where trends agrees with both sp and runs should be treated as the top-shelf play type once the slate populates. For team filters, keep LAD and BOS at the top of the watchlist: LAD's strong-play record is 28-7 (80%, +27.0u) and BOS sits at 22-7 (76%, +19.0u) when the model likes them — easily the best team-level ROI in the data. Fade NYY in any strong-play spot: 9-14 (39%, -4.0u) is the only team leader bleeding units, and it should get discounted even if the raw category math says \"like.\" When today's actual board loads, filter first through trends+sp agreement, then check if LAD, BOS, TBR, or MIL appear — that intersection is where the season's edge has consistently shown up.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 920
+  }
+}
