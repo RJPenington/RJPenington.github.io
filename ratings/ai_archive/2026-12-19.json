@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-19",
+  "generated_at": "2026-12-19T05:29:00",
+  "model": "claude-sonnet-5",
+  "summary": "Off-season reality check first: zero games have run in the last 7/14/30 days, so every \"hot\" and \"cold\" rating×category flag is dormant — there's no live n to trust, and anyone citing a recent streak today is fabricating signal. That means today's board has to lean entirely on season-long baselines, and the gaps there are real and worth using. R3 is the model's best overall performer at 58% (266-196, +92.0u) on strong plays, nosing out R1's +84.0u and R2's +81.0u, while R4 — thinner sample at n=187 but picking up real signal in 447 total plays — posts a 64% strong-play rate and +63.0u, the highest percentage of the four ratings. If R4 aligns with R1/R2/R3 on a play today, that's the stack to lean into.\n\nOn category construction, trends-based combos are carrying the model: trends+sp leads at 58.0% (370-268, n=638), with trends+runs (57.3%) and trends+bullpen (56.8%) close behind — all four ratings show trends as their top category at 56% season-long, so any today's-slate game where trends agrees with sp or runs is the highest-confidence structure available. Bullpen_fatigue remains the one category to fade across every rating (sub-47% in all four: R1 47%, R2 47%, R3 47%, R4 45%) — if a bullpen_fatigue signal is driving a pick alone without trends or runs backing it, downgrade confidence or pass. For team-specific plays, go in heavy on LAD and BOS when the model likes them strong — LAD strong plays hit 80% (28-7, +27.0u) and BOS strong plays hit 76% (22-7, +19.0u), both well clear of the pack. Conversely, fade NYY strong plays outright (9-14, -4.0u, 39%) — the model's volume there isn't translating to value. Cross-reference today's matchups: any LAD or BOS game where trends+sp or trends+runs both agree is the shape of the day's best bet; any NYY lean should get a second look before staking units.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 679
+  }
+}
