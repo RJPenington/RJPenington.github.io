@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-29",
+  "generated_at": "2026-12-29T05:26:02",
+  "model": "claude-sonnet-5",
+  "summary": "First thing to flag: it's the offseason dead zone. Every 14-day and 7-day window across all four ratings and every category reads 0-0 — no games, no live samples, n=0 across the board. That means there's no \"hot\" or \"cold\" category signal to lean on today; the model is running purely on season-long baselines computed across 176 dates of history, and those numbers haven't moved and won't move until games resume. Treat any claim of a current streak as false — there isn't one to report.\n\nThat leaves the season aggregates as the only trustworthy inputs for today's slate, and they still tell a clear story if games are on the board. R4 is the standout rating when it fires: 64% (119-68, +63.0u) on strong plays season-long, nearly ten points clear of R1-R3, and its trends category alone sits at 59% (262-185, n=447) — the single best cell in the model. If R4 and R1-R3 agree on a game, that's the highest-confidence overlap available; where R4 diverges from the pack, give it the tiebreak given its edge in both volume-adjusted hit rate and units. Category-combo-wise, trends+sp (58%, 370-268) and trends+runs (57.3%, 404-301) remain the top agreement pairs — any today's-slate game where trends lines up with sp or runs on the same side is the shape to prioritize over single-category reads.\n\nOn team trends, lean into LAD and BOS when the model likes them: LAD strong plays sit at 80% (28-7, +27.0u) and BOS at 76% (22-7, +19.0u), both well clear of the field. TBR (70%, +21.0u) and MIL (69%, +18.0u) are the high-volume, high-reliability names too — if any of these four show up as a strong play today, it's the closest thing to a green light the model offers. Fade NYY on strong plays specifically: 9-14 (39%, -4.0u) is the one red flag among the high-volume teams, so even if the base rating likes a Yankees game, don't let volume alone override that weak conversion rate.",
+  "usage": {
+    "input_tokens": 2403,
+    "output_tokens": 666
+  }
+}
